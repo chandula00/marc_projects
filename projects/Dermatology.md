@@ -2,6 +2,7 @@
 project: "Data-Centric AI for Fair and Robust Dermatology"
 projectMembers:
   - chandulaj@eng.pdn.ac.lk
+  - e19344@eng.pdn.ac.lk
 supervisors: []
 researchArea: Biomedical Engineering and Wearables
 researchPillars: []
